@@ -19,7 +19,7 @@ abstract class NellaPresenter extends Presenter
 	public Override $override;
 
 	/**
-	 * @return string[]
+	 * @return non-empty-array<int, string>
 	 */
 	public function formatLayoutTemplateFiles(): array
 	{
@@ -27,7 +27,7 @@ abstract class NellaPresenter extends Presenter
 	}
 
 	/**
-	 * @return string[]
+	 * @return non-empty-array<int, string>
 	 */
 	public function formatTemplateFiles(): array
 	{

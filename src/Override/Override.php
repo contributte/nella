@@ -17,7 +17,7 @@ class Override
 	}
 
 	/**
-	 * @return string[]
+	 * @return non-empty-array<int, string>
 	 */
 	public function getLayoutTemplateFiles(NellaPresenter $presenter): array
 	{
@@ -46,7 +46,7 @@ class Override
 	}
 
 	/**
-	 * @return string[]
+	 * @return non-empty-array<int, string>
 	 */
 	public function getTemplateFiles(NellaPresenter $presenter): array
 	{
