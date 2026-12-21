@@ -12,9 +12,7 @@ class Error4xxPresenter extends NellaPresenter
 	{
 		parent::startup();
 
-		$request = $this->getRequest();
-
-		if ($request !== null && !$request->isMethod(Request::FORWARD)) {
+		if (!$this->getRequest()->isMethod(Request::Forward)) {
 			$this->error('Invalid access to Error4xx presenter');
 		}
 

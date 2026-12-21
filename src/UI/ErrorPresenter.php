@@ -10,7 +10,7 @@ use Nette\Application\Response as AppResponse;
 use Nette\Application\Responses\CallbackResponse;
 use Nette\Application\Responses\ForwardResponse;
 use Nette\Http\IRequest as HttpRequest;
-use Nette\Http\Response as HttpResponse;
+use Nette\Http\IResponse as HttpResponse;
 use Tracy\ILogger;
 
 class ErrorPresenter implements IPresenter
